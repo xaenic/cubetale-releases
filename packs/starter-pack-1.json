@@ -1,0 +1,2543 @@
+{
+    "id": "starter-pack-1",
+    "version": 1,
+    "title": "Starter Pack 1",
+    "description": "34 characters, 17 places, 23 story ideas and 4 art styles to start from.",
+    "characters": [
+        {
+            "id": "bea_baker",
+            "name": "Bea the Baker",
+            "tags": [
+                "job",
+                "food"
+            ],
+            "spec": {
+                "name": "Bea the Baker",
+                "seed": 9000,
+                "body": {
+                    "build": "adult",
+                    "height": 0.9822116,
+                    "headSize": 1.0291955,
+                    "width": 1.0132061
+                },
+                "skin": "#F7D7B5",
+                "hair": {
+                    "style": "bun",
+                    "color": "#A0522D"
+                },
+                "top": {
+                    "style": "apron",
+                    "color": "#FDFEFE",
+                    "pattern": "solid",
+                    "patternColor": "#FF6FAE"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2B3A55"
+                },
+                "shoes": "#1C1C1C",
+                "accessories": [
+                    "chef_hat"
+                ],
+                "face": {
+                    "expression": "happy",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "coach_rex",
+            "name": "Coach Rex",
+            "tags": [
+                "job",
+                "sport"
+            ],
+            "spec": {
+                "name": "Coach Rex",
+                "seed": 9037,
+                "body": {
+                    "build": "tall",
+                    "height": 1.0252706,
+                    "headSize": 0.98290795,
+                    "width": 0.9672121
+                },
+                "skin": "#F2C9A0",
+                "hair": {
+                    "style": "short",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "uniform",
+                    "color": "#E74C3C",
+                    "pattern": "stripes",
+                    "patternColor": "#27AE60"
+                },
+                "bottom": {
+                    "style": "shorts",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "cap"
+                ],
+                "face": {
+                    "expression": "determined",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "nurse_ivy",
+            "name": "Nurse Ivy",
+            "tags": [
+                "job",
+                "hospital"
+            ],
+            "spec": {
+                "name": "Nurse Ivy",
+                "seed": 9074,
+                "body": {
+                    "build": "adult",
+                    "height": 0.9885523,
+                    "headSize": 0.95262384,
+                    "width": 0.9800588
+                },
+                "skin": "#C68642",
+                "hair": {
+                    "style": "ponytail",
+                    "color": "#3B2A1E"
+                },
+                "top": {
+                    "style": "uniform",
+                    "color": "#1ABC9C",
+                    "pattern": "badge",
+                    "patternColor": "#7F8C8D"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#16A085"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [],
+                "face": {
+                    "expression": "smile",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "dr_omar",
+            "name": "Dr. Omar",
+            "tags": [
+                "job",
+                "hospital"
+            ],
+            "spec": {
+                "name": "Dr. Omar",
+                "seed": 9111,
+                "body": {
+                    "build": "adult",
+                    "height": 0.99998105,
+                    "headSize": 1.0829309,
+                    "width": 1.006948
+                },
+                "skin": "#5C3A21",
+                "hair": {
+                    "style": "short",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "coat",
+                    "color": "#FDFEFE",
+                    "pattern": "badge",
+                    "patternColor": "#16A085"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#34495E"
+                },
+                "shoes": "#E74C3C",
+                "accessories": [
+                    "glasses"
+                ],
+                "face": {
+                    "expression": "neutral",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "kit_builder",
+            "name": "Kit the Builder",
+            "tags": [
+                "job"
+            ],
+            "spec": {
+                "name": "Kit the Builder",
+                "seed": 9148,
+                "body": {
+                    "build": "chunky",
+                    "height": 0.99647176,
+                    "headSize": 1.0498568,
+                    "width": 1.25
+                },
+                "skin": "#5C3A21",
+                "hair": {
+                    "style": "short",
+                    "color": "#E07A2E"
+                },
+                "top": {
+                    "style": "tshirt",
+                    "color": "#F39C12",
+                    "pattern": "overalls",
+                    "patternColor": "#F39C12"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2980B9"
+                },
+                "shoes": "#1C1C1C",
+                "accessories": [
+                    "hard_hat"
+                ],
+                "face": {
+                    "expression": "happy",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "king_bramble",
+            "name": "King Bramble",
+            "tags": [
+                "royal",
+                "fantasy"
+            ],
+            "spec": {
+                "name": "King Bramble",
+                "seed": 9185,
+                "body": {
+                    "build": "elder",
+                    "height": 0.9529405,
+                    "headSize": 0.99269223,
+                    "width": 1.0067234
+                },
+                "skin": "#F2C9A0",
+                "hair": {
+                    "style": "short",
+                    "color": "#ECECEC"
+                },
+                "top": {
+                    "style": "suit",
+                    "color": "#8E44AD",
+                    "pattern": "belt",
+                    "patternColor": "#27AE60"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#1C1C1C",
+                "accessories": [
+                    "crown",
+                    "cape",
+                    "beard"
+                ],
+                "face": {
+                    "expression": "smug",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "queen_sorrel",
+            "name": "Queen Sorrel",
+            "tags": [
+                "royal",
+                "fantasy"
+            ],
+            "spec": {
+                "name": "Queen Sorrel",
+                "seed": 9222,
+                "body": {
+                    "build": "adult",
+                    "height": 0.96550167,
+                    "headSize": 1.0299505,
+                    "width": 0.9841206
+                },
+                "skin": "#F2C9A0",
+                "hair": {
+                    "style": "long",
+                    "color": "#D9A45B"
+                },
+                "top": {
+                    "style": "dress",
+                    "color": "#C0392B",
+                    "pattern": "belt",
+                    "patternColor": "#E67E22"
+                },
+                "bottom": {
+                    "style": "none",
+                    "color": "#C0392B"
+                },
+                "shoes": "#8B4513",
+                "accessories": [
+                    "crown",
+                    "earrings"
+                ],
+                "face": {
+                    "expression": "proud",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "detective_juno",
+            "name": "Detective Juno",
+            "tags": [
+                "mystery",
+                "job"
+            ],
+            "spec": {
+                "name": "Detective Juno",
+                "seed": 9259,
+                "body": {
+                    "build": "tall",
+                    "height": 0.97591364,
+                    "headSize": 1.0698929,
+                    "width": 1.25
+                },
+                "skin": "#FFDFC4",
+                "hair": {
+                    "style": "bob",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "coat",
+                    "color": "#D9A066",
+                    "pattern": "belt",
+                    "patternColor": "#D35400"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#34495E"
+                },
+                "shoes": "#F1C40F",
+                "accessories": [
+                    "glasses",
+                    "scarf"
+                ],
+                "face": {
+                    "expression": "suspicious",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "dash_skater",
+            "name": "Dash",
+            "tags": [
+                "teen",
+                "sport"
+            ],
+            "spec": {
+                "name": "Dash",
+                "seed": 9296,
+                "body": {
+                    "build": "teen",
+                    "height": 1.0030439,
+                    "headSize": 0.9900761,
+                    "width": 0.9634358
+                },
+                "skin": "#F2C9A0",
+                "hair": {
+                    "style": "spiky",
+                    "color": "#2E86DE"
+                },
+                "top": {
+                    "style": "hoodie",
+                    "color": "#27AE60",
+                    "pattern": "two_tone",
+                    "patternColor": "#2ECC71"
+                },
+                "bottom": {
+                    "style": "shorts",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#E74C3C",
+                "accessories": [
+                    "cap"
+                ],
+                "face": {
+                    "expression": "excited",
+                    "blush": true,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "pixel_gamer",
+            "name": "Pixel",
+            "tags": [
+                "teen"
+            ],
+            "spec": {
+                "name": "Pixel",
+                "seed": 9333,
+                "body": {
+                    "build": "teen",
+                    "height": 1.0120898,
+                    "headSize": 0.95299965,
+                    "width": 0.9626363
+                },
+                "skin": "#D9A066",
+                "hair": {
+                    "style": "curly",
+                    "color": "#8E44AD"
+                },
+                "top": {
+                    "style": "hoodie",
+                    "color": "#34495E",
+                    "pattern": "badge",
+                    "patternColor": "#F1C40F"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "headphones"
+                ],
+                "face": {
+                    "expression": "focused",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "grandma_rose",
+            "name": "Grandma Rose",
+            "tags": [
+                "family",
+                "elder"
+            ],
+            "spec": {
+                "name": "Grandma Rose",
+                "seed": 9370,
+                "body": {
+                    "build": "elder",
+                    "height": 1.0242498,
+                    "headSize": 1.0602496,
+                    "width": 1.035179
+                },
+                "skin": "#E0AC69",
+                "hair": {
+                    "style": "bun",
+                    "color": "#ECECEC"
+                },
+                "top": {
+                    "style": "sweater",
+                    "color": "#FF6FAE",
+                    "pattern": "checks",
+                    "patternColor": "#FDFEFE"
+                },
+                "bottom": {
+                    "style": "skirt",
+                    "color": "#7F8C8D"
+                },
+                "shoes": "#1C1C1C",
+                "accessories": [
+                    "glasses"
+                ],
+                "face": {
+                    "expression": "smile",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "grandpa_basil",
+            "name": "Grandpa Basil",
+            "tags": [
+                "family",
+                "elder"
+            ],
+            "spec": {
+                "name": "Grandpa Basil",
+                "seed": 9407,
+                "body": {
+                    "build": "elder",
+                    "height": 1.0140996,
+                    "headSize": 1.0162625,
+                    "width": 1.0469201
+                },
+                "skin": "#C68642",
+                "hair": {
+                    "style": "bald_sides",
+                    "color": "#ECECEC"
+                },
+                "top": {
+                    "style": "sweater",
+                    "color": "#16A085",
+                    "pattern": "solid",
+                    "patternColor": "#F39C12"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#7F8C8D"
+                },
+                "shoes": "#F1C40F",
+                "accessories": [
+                    "mustache",
+                    "glasses"
+                ],
+                "face": {
+                    "expression": "neutral",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "ms_hazel",
+            "name": "Ms Hazel",
+            "tags": [
+                "school",
+                "job"
+            ],
+            "spec": {
+                "name": "Ms Hazel",
+                "seed": 9444,
+                "body": {
+                    "build": "adult",
+                    "height": 1.0050818,
+                    "headSize": 1.098803,
+                    "width": 0.96049994
+                },
+                "skin": "#C68642",
+                "hair": {
+                    "style": "long",
+                    "color": "#6B3E1E"
+                },
+                "top": {
+                    "style": "jacket",
+                    "color": "#9B59B6",
+                    "pattern": "collar",
+                    "patternColor": "#1ABC9C"
+                },
+                "bottom": {
+                    "style": "skirt",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#1C1C1C",
+                "accessories": [
+                    "glasses"
+                ],
+                "face": {
+                    "expression": "neutral",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "principal_quill",
+            "name": "Principal Quill",
+            "tags": [
+                "school",
+                "job"
+            ],
+            "spec": {
+                "name": "Principal Quill",
+                "seed": 9481,
+                "body": {
+                    "build": "tall",
+                    "height": 0.9544242,
+                    "headSize": 1.0998391,
+                    "width": 0.98010135
+                },
+                "skin": "#FFDFC4",
+                "hair": {
+                    "style": "bald_sides",
+                    "color": "#3B2A1E"
+                },
+                "top": {
+                    "style": "suit",
+                    "color": "#2C3E50",
+                    "pattern": "collar",
+                    "patternColor": "#D35400"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#F1C40F",
+                "accessories": [
+                    "tie",
+                    "glasses"
+                ],
+                "face": {
+                    "expression": "grumpy",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "chef_marco",
+            "name": "Chef Marco",
+            "tags": [
+                "job",
+                "food"
+            ],
+            "spec": {
+                "name": "Chef Marco",
+                "seed": 9518,
+                "body": {
+                    "build": "chunky",
+                    "height": 1.0225842,
+                    "headSize": 1.0311391,
+                    "width": 1.25
+                },
+                "skin": "#F7D7B5",
+                "hair": {
+                    "style": "short",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "apron",
+                    "color": "#ECF0F1",
+                    "pattern": "two_tone",
+                    "patternColor": "#E67E22"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#34495E"
+                },
+                "shoes": "#E74C3C",
+                "accessories": [
+                    "chef_hat",
+                    "mustache"
+                ],
+                "face": {
+                    "expression": "happy",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "clover_farmer",
+            "name": "Clover",
+            "tags": [
+                "job",
+                "outdoors"
+            ],
+            "spec": {
+                "name": "Clover",
+                "seed": 9555,
+                "body": {
+                    "build": "adult",
+                    "height": 1.0163461,
+                    "headSize": 0.98749685,
+                    "width": 1.0154881
+                },
+                "skin": "#F7D7B5",
+                "hair": {
+                    "style": "pigtails",
+                    "color": "#F1D27A"
+                },
+                "top": {
+                    "style": "tshirt",
+                    "color": "#E74C3C",
+                    "pattern": "overalls",
+                    "patternColor": "#16A085"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2980B9"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "cowboy_hat"
+                ],
+                "face": {
+                    "expression": "smile",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "vex_rocker",
+            "name": "Vex",
+            "tags": [
+                "music",
+                "teen"
+            ],
+            "spec": {
+                "name": "Vex",
+                "seed": 9592,
+                "body": {
+                    "build": "teen",
+                    "height": 0.9852686,
+                    "headSize": 1.0395162,
+                    "width": 0.98932683
+                },
+                "skin": "#F2C9A0",
+                "hair": {
+                    "style": "mohawk",
+                    "color": "#C0392B"
+                },
+                "top": {
+                    "style": "jacket",
+                    "color": "#2C3E50",
+                    "pattern": "badge",
+                    "patternColor": "#F1C40F"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#1C1C1C"
+                },
+                "shoes": "#F4F4F4",
+                "accessories": [
+                    "sunglasses",
+                    "earrings"
+                ],
+                "face": {
+                    "expression": "cheeky",
+                    "blush": true,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "dr_nova",
+            "name": "Dr. Nova",
+            "tags": [
+                "science",
+                "job"
+            ],
+            "spec": {
+                "name": "Dr. Nova",
+                "seed": 9629,
+                "body": {
+                    "build": "adult",
+                    "height": 1.045389,
+                    "headSize": 1.0454233,
+                    "width": 1.25
+                },
+                "skin": "#FFDFC4",
+                "hair": {
+                    "style": "afro",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "coat",
+                    "color": "#FDFEFE",
+                    "pattern": "badge",
+                    "patternColor": "#2980B9"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#3A7BD5"
+                },
+                "shoes": "#F1C40F",
+                "accessories": [
+                    "glasses"
+                ],
+                "face": {
+                    "expression": "awe",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "orbit_pilot",
+            "name": "Orbit",
+            "tags": [
+                "space",
+                "job"
+            ],
+            "spec": {
+                "name": "Orbit",
+                "seed": 9666,
+                "body": {
+                    "build": "adult",
+                    "height": 1.0250535,
+                    "headSize": 1.0949426,
+                    "width": 1.0047657
+                },
+                "skin": "#FFDFC4",
+                "hair": {
+                    "style": "short",
+                    "color": "#F1D27A"
+                },
+                "top": {
+                    "style": "uniform",
+                    "color": "#ECF0F1",
+                    "pattern": "belt",
+                    "patternColor": "#34495E"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#ECF0F1"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "backpack"
+                ],
+                "face": {
+                    "expression": "determined",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "captain_marlow",
+            "name": "Captain Marlow",
+            "tags": [
+                "adventure"
+            ],
+            "spec": {
+                "name": "Captain Marlow",
+                "seed": 9703,
+                "body": {
+                    "build": "chunky",
+                    "height": 0.984499,
+                    "headSize": 1.0497775,
+                    "width": 1.25
+                },
+                "skin": "#D9A066",
+                "hair": {
+                    "style": "long",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "coat",
+                    "color": "#C0392B",
+                    "pattern": "belt",
+                    "patternColor": "#27AE60"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "beard",
+                    "cowboy_hat"
+                ],
+                "face": {
+                    "expression": "smug",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "fennel_wizard",
+            "name": "Fennel the Wise",
+            "tags": [
+                "fantasy",
+                "elder"
+            ],
+            "spec": {
+                "name": "Fennel the Wise",
+                "seed": 9740,
+                "body": {
+                    "build": "elder",
+                    "height": 0.97406214,
+                    "headSize": 0.9522352,
+                    "width": 1.0392486
+                },
+                "skin": "#C68642",
+                "hair": {
+                    "style": "long",
+                    "color": "#ECECEC"
+                },
+                "top": {
+                    "style": "coat",
+                    "color": "#3A0CA3",
+                    "pattern": "belt",
+                    "patternColor": "#C0392B"
+                },
+                "bottom": {
+                    "style": "none",
+                    "color": "#3A0CA3"
+                },
+                "shoes": "#F4F4F4",
+                "accessories": [
+                    "beard",
+                    "cape"
+                ],
+                "face": {
+                    "expression": "thinking",
+                    "blush": true,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "sir_brick",
+            "name": "Sir Brick",
+            "tags": [
+                "fantasy"
+            ],
+            "spec": {
+                "name": "Sir Brick",
+                "seed": 9777,
+                "body": {
+                    "build": "tall",
+                    "height": 1.0076792,
+                    "headSize": 0.9810053,
+                    "width": 1.042733
+                },
+                "skin": "#F7D7B5",
+                "hair": {
+                    "style": "short",
+                    "color": "#6B3E1E"
+                },
+                "top": {
+                    "style": "suit",
+                    "color": "#7F8C8D",
+                    "pattern": "belt",
+                    "patternColor": "#FF6FAE"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#7F8C8D"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "cape"
+                ],
+                "face": {
+                    "expression": "determined",
+                    "blush": false,
+                    "freckles": true
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "pip_kid",
+            "name": "Pip",
+            "tags": [
+                "kid",
+                "school"
+            ],
+            "spec": {
+                "name": "Pip",
+                "seed": 9814,
+                "body": {
+                    "build": "kid",
+                    "height": 1.0120995,
+                    "headSize": 1.0782888,
+                    "width": 1.037062
+                },
+                "skin": "#E0AC69",
+                "hair": {
+                    "style": "pigtails",
+                    "color": "#E07A2E"
+                },
+                "top": {
+                    "style": "tshirt",
+                    "color": "#F1C40F",
+                    "pattern": "stripes",
+                    "patternColor": "#F39C12"
+                },
+                "bottom": {
+                    "style": "skirt",
+                    "color": "#3A7BD5"
+                },
+                "shoes": "#F4F4F4",
+                "accessories": [
+                    "backpack",
+                    "bow"
+                ],
+                "face": {
+                    "expression": "excited",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "ollie_kid",
+            "name": "Ollie",
+            "tags": [
+                "kid",
+                "school"
+            ],
+            "spec": {
+                "name": "Ollie",
+                "seed": 9851,
+                "body": {
+                    "build": "kid",
+                    "height": 1.0062813,
+                    "headSize": 1.0870229,
+                    "width": 1.0399749
+                },
+                "skin": "#E0AC69",
+                "hair": {
+                    "style": "spiky",
+                    "color": "#3B2A1E"
+                },
+                "top": {
+                    "style": "tshirt",
+                    "color": "#3A7BD5",
+                    "pattern": "badge",
+                    "patternColor": "#27AE60"
+                },
+                "bottom": {
+                    "style": "shorts",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#8B4513",
+                "accessories": [
+                    "cap"
+                ],
+                "face": {
+                    "expression": "happy",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "wren_mail",
+            "name": "Wren the Mail Carrier",
+            "tags": [
+                "job",
+                "town"
+            ],
+            "spec": {
+                "name": "Wren the Mail Carrier",
+                "seed": 9888,
+                "body": {
+                    "build": "adult",
+                    "height": 0.97565234,
+                    "headSize": 1.0186116,
+                    "width": 1.0266184
+                },
+                "skin": "#E0AC69",
+                "hair": {
+                    "style": "ponytail",
+                    "color": "#A0522D"
+                },
+                "top": {
+                    "style": "uniform",
+                    "color": "#2980B9",
+                    "pattern": "badge",
+                    "patternColor": "#FF6FAE"
+                },
+                "bottom": {
+                    "style": "shorts",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "cap",
+                    "bag"
+                ],
+                "face": {
+                    "expression": "smile",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "coral_lifeguard",
+            "name": "Coral",
+            "tags": [
+                "beach",
+                "job"
+            ],
+            "spec": {
+                "name": "Coral",
+                "seed": 9925,
+                "body": {
+                    "build": "teen",
+                    "height": 0.9889417,
+                    "headSize": 0.98281085,
+                    "width": 1.0443149
+                },
+                "skin": "#8D5524",
+                "hair": {
+                    "style": "long",
+                    "color": "#F1D27A"
+                },
+                "top": {
+                    "style": "tank",
+                    "color": "#E74C3C",
+                    "pattern": "solid",
+                    "patternColor": "#E74C3C"
+                },
+                "bottom": {
+                    "style": "shorts",
+                    "color": "#E74C3C"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "sunglasses"
+                ],
+                "face": {
+                    "expression": "proud",
+                    "blush": false,
+                    "freckles": true
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "sage_barista",
+            "name": "Sage",
+            "tags": [
+                "cafe",
+                "job"
+            ],
+            "spec": {
+                "name": "Sage",
+                "seed": 9962,
+                "body": {
+                    "build": "adult",
+                    "height": 0.9653076,
+                    "headSize": 1.0364577,
+                    "width": 0.9698457
+                },
+                "skin": "#FFDFC4",
+                "hair": {
+                    "style": "curly",
+                    "color": "#6B3E1E"
+                },
+                "top": {
+                    "style": "apron",
+                    "color": "#6B3E1E",
+                    "pattern": "solid",
+                    "patternColor": "#2ECC71"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "beanie"
+                ],
+                "face": {
+                    "expression": "smile",
+                    "blush": false,
+                    "freckles": true
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "mo_shopkeeper",
+            "name": "Mo",
+            "tags": [
+                "shop",
+                "job"
+            ],
+            "spec": {
+                "name": "Mo",
+                "seed": 9999,
+                "body": {
+                    "build": "chunky",
+                    "height": 0.9511656,
+                    "headSize": 1.0234735,
+                    "width": 1.25
+                },
+                "skin": "#8D5524",
+                "hair": {
+                    "style": "bald_sides",
+                    "color": "#3B2A1E"
+                },
+                "top": {
+                    "style": "apron",
+                    "color": "#27AE60",
+                    "pattern": "solid",
+                    "patternColor": "#F1C40F"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#34495E"
+                },
+                "shoes": "#E74C3C",
+                "accessories": [
+                    "glasses",
+                    "mustache"
+                ],
+                "face": {
+                    "expression": "neutral",
+                    "blush": true,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "luxe_star",
+            "name": "Luxe",
+            "tags": [
+                "teen",
+                "fame"
+            ],
+            "spec": {
+                "name": "Luxe",
+                "seed": 10036,
+                "body": {
+                    "build": "teen",
+                    "height": 1.0066364,
+                    "headSize": 0.9973494,
+                    "width": 1.0093982
+                },
+                "skin": "#D9A066",
+                "hair": {
+                    "style": "long",
+                    "color": "#FF6FAE"
+                },
+                "top": {
+                    "style": "jacket",
+                    "color": "#FF6FAE",
+                    "pattern": "two_tone",
+                    "patternColor": "#34495E"
+                },
+                "bottom": {
+                    "style": "skirt",
+                    "color": "#FDFEFE"
+                },
+                "shoes": "#E74C3C",
+                "accessories": [
+                    "sunglasses",
+                    "earrings"
+                ],
+                "face": {
+                    "expression": "smug",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "grimsby_villain",
+            "name": "Mr. Grimsby",
+            "tags": [
+                "villain"
+            ],
+            "spec": {
+                "name": "Mr. Grimsby",
+                "seed": 10073,
+                "body": {
+                    "build": "tall",
+                    "height": 0.9751502,
+                    "headSize": 1.0938289,
+                    "width": 0.96377546
+                },
+                "skin": "#5C3A21",
+                "hair": {
+                    "style": "short",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "suit",
+                    "color": "#1C1C1C",
+                    "pattern": "collar",
+                    "patternColor": "#2980B9"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#1C1C1C"
+                },
+                "shoes": "#E74C3C",
+                "accessories": [
+                    "top_hat",
+                    "mustache",
+                    "cape"
+                ],
+                "face": {
+                    "expression": "evil",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "bolt_hero",
+            "name": "Bolt",
+            "tags": [
+                "hero"
+            ],
+            "spec": {
+                "name": "Bolt",
+                "seed": 10110,
+                "body": {
+                    "build": "adult",
+                    "height": 1.0042549,
+                    "headSize": 1.091983,
+                    "width": 1.25
+                },
+                "skin": "#F7D7B5",
+                "hair": {
+                    "style": "spiky",
+                    "color": "#F1D27A"
+                },
+                "top": {
+                    "style": "uniform",
+                    "color": "#2E86DE",
+                    "pattern": "belt",
+                    "patternColor": "#FDFEFE"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2E86DE"
+                },
+                "shoes": "#3A7BD5",
+                "accessories": [
+                    "mask",
+                    "cape"
+                ],
+                "face": {
+                    "expression": "determined",
+                    "blush": true,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "milo_brain",
+            "name": "Milo",
+            "tags": [
+                "school",
+                "teen"
+            ],
+            "spec": {
+                "name": "Milo",
+                "seed": 10147,
+                "body": {
+                    "build": "teen",
+                    "height": 0.9937192,
+                    "headSize": 1.0641106,
+                    "width": 1.0253043
+                },
+                "skin": "#D9A066",
+                "hair": {
+                    "style": "short",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "sweater",
+                    "color": "#16A085",
+                    "pattern": "collar",
+                    "patternColor": "#34495E"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#7F8C8D"
+                },
+                "shoes": "#1C1C1C",
+                "accessories": [
+                    "glasses",
+                    "tie"
+                ],
+                "face": {
+                    "expression": "thinking",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "ruby_cheer",
+            "name": "Ruby",
+            "tags": [
+                "school",
+                "sport"
+            ],
+            "spec": {
+                "name": "Ruby",
+                "seed": 10184,
+                "body": {
+                    "build": "teen",
+                    "height": 0.9764491,
+                    "headSize": 0.9858699,
+                    "width": 1.0247908
+                },
+                "skin": "#C68642",
+                "hair": {
+                    "style": "ponytail",
+                    "color": "#C0392B"
+                },
+                "top": {
+                    "style": "uniform",
+                    "color": "#E74C3C",
+                    "pattern": "stripes",
+                    "patternColor": "#F1C40F"
+                },
+                "bottom": {
+                    "style": "skirt",
+                    "color": "#ECF0F1"
+                },
+                "shoes": "#F4F4F4",
+                "accessories": [
+                    "bow"
+                ],
+                "face": {
+                    "expression": "excited",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        },
+        {
+            "id": "tank_bully",
+            "name": "Tank",
+            "tags": [
+                "school",
+                "villain"
+            ],
+            "spec": {
+                "name": "Tank",
+                "seed": 10221,
+                "body": {
+                    "build": "chunky",
+                    "height": 0.96800953,
+                    "headSize": 1.0292368,
+                    "width": 1.25
+                },
+                "skin": "#E0AC69",
+                "hair": {
+                    "style": "mohawk",
+                    "color": "#1C1C1C"
+                },
+                "top": {
+                    "style": "tank",
+                    "color": "#7F8C8D",
+                    "pattern": "solid",
+                    "patternColor": "#FDFEFE"
+                },
+                "bottom": {
+                    "style": "pants",
+                    "color": "#2C3E50"
+                },
+                "shoes": "#E74C3C",
+                "accessories": [
+                    "cap"
+                ],
+                "face": {
+                    "expression": "angry",
+                    "blush": false,
+                    "freckles": false
+                },
+                "shoeStyle": "sneakers"
+            }
+        }
+    ],
+    "worlds": [
+        {
+            "id": "sunny_main_street",
+            "name": "Sunny Main Street",
+            "tags": [
+                "town",
+                "day"
+            ],
+            "spec": {
+                "place": "town_street",
+                "seed": 4101,
+                "time": "day",
+                "weather": "none",
+                "density": 0.95,
+                "palette": "bright",
+                "sign": "MAIN ST"
+            }
+        },
+        {
+            "id": "rainy_downtown",
+            "name": "Rainy Downtown Night",
+            "tags": [
+                "city",
+                "night",
+                "rain"
+            ],
+            "spec": {
+                "place": "night_city",
+                "seed": 4102,
+                "time": "night",
+                "weather": "rain",
+                "density": 0.9,
+                "palette": "cool"
+            }
+        },
+        {
+            "id": "snowy_park",
+            "name": "Snowy Park",
+            "tags": [
+                "park",
+                "winter"
+            ],
+            "spec": {
+                "place": "park",
+                "seed": 4103,
+                "time": "day",
+                "weather": "snow",
+                "density": 0.85,
+                "palette": "cool"
+            }
+        },
+        {
+            "id": "golden_beach",
+            "name": "Golden Hour Beach",
+            "tags": [
+                "beach",
+                "sunset"
+            ],
+            "spec": {
+                "place": "beach",
+                "seed": 4104,
+                "time": "golden",
+                "weather": "none",
+                "density": 0.85,
+                "palette": "warm"
+            }
+        },
+        {
+            "id": "foggy_forest",
+            "name": "Foggy Forest",
+            "tags": [
+                "forest",
+                "spooky"
+            ],
+            "spec": {
+                "place": "forest",
+                "seed": 4105,
+                "time": "overcast",
+                "weather": "fog",
+                "density": 0.9,
+                "palette": "cool"
+            }
+        },
+        {
+            "id": "school_yard_morning",
+            "name": "School Yard Morning",
+            "tags": [
+                "school",
+                "day"
+            ],
+            "spec": {
+                "place": "school_yard",
+                "seed": 4106,
+                "time": "day",
+                "weather": "none",
+                "density": 0.95,
+                "palette": "bright",
+                "sign": "MAPLE SCHOOL"
+            }
+        },
+        {
+            "id": "cozy_living_room",
+            "name": "Cozy Living Room",
+            "tags": [
+                "home",
+                "indoor"
+            ],
+            "spec": {
+                "place": "house_living",
+                "seed": 4107,
+                "time": "day",
+                "weather": "none",
+                "density": 0.95,
+                "palette": "warm"
+            }
+        },
+        {
+            "id": "midnight_kitchen",
+            "name": "Midnight Kitchen",
+            "tags": [
+                "home",
+                "night",
+                "indoor"
+            ],
+            "spec": {
+                "place": "kitchen",
+                "seed": 4108,
+                "time": "night",
+                "weather": "none",
+                "density": 0.9,
+                "palette": "cool"
+            }
+        },
+        {
+            "id": "pastel_bedroom",
+            "name": "Pastel Bedroom",
+            "tags": [
+                "home",
+                "indoor",
+                "cute"
+            ],
+            "spec": {
+                "place": "bedroom",
+                "seed": 4109,
+                "time": "day",
+                "weather": "none",
+                "density": 0.9,
+                "palette": "pastel"
+            }
+        },
+        {
+            "id": "room_twelve",
+            "name": "Room 12",
+            "tags": [
+                "school",
+                "indoor"
+            ],
+            "spec": {
+                "place": "classroom",
+                "seed": 4110,
+                "time": "day",
+                "weather": "none",
+                "density": 0.95,
+                "palette": "bright",
+                "sign": "ROOM 12"
+            }
+        },
+        {
+            "id": "corner_shop",
+            "name": "Corner Shop",
+            "tags": [
+                "shop",
+                "indoor"
+            ],
+            "spec": {
+                "place": "shop",
+                "seed": 4111,
+                "time": "day",
+                "weather": "none",
+                "density": 0.95,
+                "palette": "bright",
+                "sign": "CORNER SHOP"
+            }
+        },
+        {
+            "id": "town_clinic",
+            "name": "Town Clinic",
+            "tags": [
+                "hospital",
+                "indoor"
+            ],
+            "spec": {
+                "place": "hospital",
+                "seed": 4112,
+                "time": "day",
+                "weather": "none",
+                "density": 0.9,
+                "palette": "cool",
+                "sign": "CLINIC"
+            }
+        },
+        {
+            "id": "morning_cup_cafe",
+            "name": "Morning Cup Cafe",
+            "tags": [
+                "cafe",
+                "indoor"
+            ],
+            "spec": {
+                "place": "cafe",
+                "seed": 4113,
+                "time": "day",
+                "weather": "none",
+                "density": 0.95,
+                "palette": "warm",
+                "sign": "MORNING CUP"
+            }
+        },
+        {
+            "id": "stormy_beach",
+            "name": "Stormy Beach",
+            "tags": [
+                "beach",
+                "rain"
+            ],
+            "spec": {
+                "place": "beach",
+                "seed": 4114,
+                "time": "overcast",
+                "weather": "rain",
+                "density": 0.8,
+                "palette": "cool"
+            }
+        },
+        {
+            "id": "campfire_woods",
+            "name": "Campfire Woods",
+            "tags": [
+                "forest",
+                "night"
+            ],
+            "spec": {
+                "place": "forest",
+                "seed": 4115,
+                "time": "night",
+                "weather": "none",
+                "density": 0.9,
+                "palette": "warm"
+            }
+        },
+        {
+            "id": "sunset_street",
+            "name": "Sunset Street",
+            "tags": [
+                "town",
+                "sunset"
+            ],
+            "spec": {
+                "place": "town_street",
+                "seed": 4116,
+                "time": "golden",
+                "weather": "none",
+                "density": 0.9,
+                "palette": "warm",
+                "sign": "BAKERY"
+            }
+        },
+        {
+            "id": "winter_town",
+            "name": "Winter Town",
+            "tags": [
+                "town",
+                "winter"
+            ],
+            "spec": {
+                "place": "town_street",
+                "seed": 4117,
+                "time": "overcast",
+                "weather": "snow",
+                "density": 0.9,
+                "palette": "pastel"
+            }
+        }
+    ],
+    "scenarios": [
+        {
+            "id": "whisper_town",
+            "title": "The Whisper Town",
+            "tags": [
+                "rule",
+                "funny"
+            ],
+            "mood": "mystery",
+            "template": "in_this_town",
+            "idea": "In this town, anyone who talks above a whisper turns into a statue for one minute",
+            "hook": "In this town, you can only whisper",
+            "places": [
+                "town_street",
+                "classroom"
+            ]
+        },
+        {
+            "id": "backwards_birthdays",
+            "title": "Backwards Birthdays",
+            "tags": [
+                "rule",
+                "family"
+            ],
+            "mood": "playful",
+            "template": "in_this_town",
+            "idea": "In this town, you get one year younger on every birthday",
+            "hook": "Here, birthdays make you younger",
+            "places": [
+                "house_living",
+                "park"
+            ]
+        },
+        {
+            "id": "honest_hats",
+            "title": "The Honest Hats",
+            "tags": [
+                "rule",
+                "school"
+            ],
+            "mood": "playful",
+            "template": "in_this_town",
+            "idea": "In this town, your hat changes colour every time you tell a lie",
+            "hook": "Your hat tells everyone when you lie",
+            "places": [
+                "school_yard",
+                "shop"
+            ]
+        },
+        {
+            "id": "rent_with_jokes",
+            "title": "Rent Paid in Jokes",
+            "tags": [
+                "rule",
+                "funny"
+            ],
+            "mood": "playful",
+            "template": "in_this_town",
+            "idea": "In this town, you pay for everything with jokes, and bad jokes cost double",
+            "hook": "Money is jokes here. Bad ones cost double",
+            "places": [
+                "shop",
+                "cafe"
+            ]
+        },
+        {
+            "id": "sleepwalk_shift",
+            "title": "The Night Shift",
+            "tags": [
+                "rule",
+                "spooky"
+            ],
+            "mood": "spooky",
+            "template": "in_this_town",
+            "idea": "In this town, everyone sleepwalks to the same house at midnight",
+            "hook": "At midnight the whole town walks to one house",
+            "places": [
+                "night_city",
+                "house_living"
+            ],
+            "style": "noir"
+        },
+        {
+            "id": "the_new_kid_is_the_teacher",
+            "title": "The New Kid",
+            "tags": [
+                "twist",
+                "school"
+            ],
+            "mood": "mystery",
+            "template": "plot_twist",
+            "idea": "A shy new kid keeps answering every question, and it turns out they are the substitute teacher",
+            "hook": "The new kid knows every answer",
+            "places": [
+                "classroom",
+                "school_yard"
+            ]
+        },
+        {
+            "id": "lost_dog_found_owner",
+            "title": "Lost and Found",
+            "tags": [
+                "twist",
+                "pets"
+            ],
+            "mood": "chill",
+            "template": "plot_twist",
+            "idea": "A girl spends all day searching for a lost dog, and the dog was looking for her the whole time",
+            "hook": "She searched all day for the lost dog",
+            "places": [
+                "park",
+                "town_street"
+            ]
+        },
+        {
+            "id": "haunted_fridge",
+            "title": "The Haunted Fridge",
+            "tags": [
+                "twist",
+                "family",
+                "funny"
+            ],
+            "mood": "spooky",
+            "template": "plot_twist",
+            "idea": "A family hears whispers from the fridge every night, and it is grandpa practising his stand-up show",
+            "hook": "The fridge whispers every night",
+            "places": [
+                "kitchen"
+            ]
+        },
+        {
+            "id": "secret_chef",
+            "title": "The Secret Chef",
+            "tags": [
+                "twist",
+                "food"
+            ],
+            "mood": "playful",
+            "template": "plot_twist",
+            "idea": "The best cook in town is never seen, and the cook turns out to be the quiet kid next door",
+            "hook": "Nobody has ever seen the town's best cook",
+            "places": [
+                "cafe",
+                "kitchen"
+            ]
+        },
+        {
+            "id": "pov_last_slice",
+            "title": "POV: The Last Slice",
+            "tags": [
+                "pov",
+                "family",
+                "funny"
+            ],
+            "mood": "playful",
+            "template": "pov",
+            "idea": "POV: you and your siblings all want the last slice of cake",
+            "hook": "POV: there is one slice left",
+            "places": [
+                "kitchen",
+                "house_living"
+            ]
+        },
+        {
+            "id": "pov_first_day",
+            "title": "POV: First Day",
+            "tags": [
+                "pov",
+                "school"
+            ],
+            "mood": "chill",
+            "template": "pov",
+            "idea": "POV: it is your first day at a new school and you sit in the wrong seat",
+            "hook": "POV: you took someone's seat",
+            "places": [
+                "classroom"
+            ]
+        },
+        {
+            "id": "pov_superpower_monday",
+            "title": "POV: Powers on Monday",
+            "tags": [
+                "pov",
+                "hero"
+            ],
+            "mood": "epic",
+            "template": "pov",
+            "idea": "POV: you wake up with a superpower, but only on Mondays",
+            "hook": "POV: you're a hero, but only on Mondays",
+            "places": [
+                "bedroom",
+                "town_street"
+            ],
+            "style": "comic_ink"
+        },
+        {
+            "id": "pov_snow_day",
+            "title": "POV: Snow Day",
+            "tags": [
+                "pov",
+                "winter"
+            ],
+            "mood": "chill",
+            "template": "pov",
+            "idea": "POV: school is cancelled for snow and you have one hour before your parents notice",
+            "hook": "POV: snow day, one hour of freedom",
+            "places": [
+                "park",
+                "house_living"
+            ],
+            "style": "frost"
+        },
+        {
+            "id": "cafe_rude_customer",
+            "title": "The Rude Customer",
+            "tags": [
+                "revenge",
+                "job"
+            ],
+            "mood": "epic",
+            "template": "revenge",
+            "idea": "A rude customer is mean to a new barista, then finds out the barista owns the cafe",
+            "hook": "He was rude to the new barista",
+            "places": [
+                "cafe"
+            ]
+        },
+        {
+            "id": "hallway_bully",
+            "title": "Hallway Bully",
+            "tags": [
+                "revenge",
+                "school"
+            ],
+            "mood": "epic",
+            "template": "revenge",
+            "idea": "A bully trips kids in the hallway until the quietest kid sets up a harmless prank",
+            "hook": "He tripped everyone in the hall",
+            "places": [
+                "classroom",
+                "school_yard"
+            ]
+        },
+        {
+            "id": "line_cutter",
+            "title": "The Line Cutter",
+            "tags": [
+                "revenge",
+                "town"
+            ],
+            "mood": "playful",
+            "template": "revenge",
+            "idea": "Someone keeps cutting in line at the shop and the whole town teaches them to wait",
+            "hook": "She cut the line one time too many",
+            "places": [
+                "shop",
+                "town_street"
+            ]
+        },
+        {
+            "id": "grandma_garden",
+            "title": "Grandma's Garden",
+            "tags": [
+                "wholesome",
+                "family"
+            ],
+            "mood": "chill",
+            "template": "wholesome",
+            "idea": "A grumpy neighbour secretly waters an old woman's garden every morning",
+            "hook": "Someone waters her garden before sunrise",
+            "places": [
+                "park",
+                "town_street"
+            ],
+            "style": "storybook"
+        },
+        {
+            "id": "lunch_swap",
+            "title": "The Lunch Swap",
+            "tags": [
+                "wholesome",
+                "school"
+            ],
+            "mood": "chill",
+            "template": "wholesome",
+            "idea": "A kid with no lunch gets half of everyone's lunch without asking",
+            "hook": "He forgot his lunch. Nobody let him go hungry",
+            "places": [
+                "classroom",
+                "school_yard"
+            ]
+        },
+        {
+            "id": "lighthouse_letters",
+            "title": "Letters for the Keeper",
+            "tags": [
+                "wholesome",
+                "beach"
+            ],
+            "mood": "sad",
+            "template": "wholesome",
+            "idea": "The kids of a beach town write letters to the lonely lighthouse keeper",
+            "hook": "Nobody had written to him in years",
+            "places": [
+                "beach"
+            ],
+            "style": "watercolor_paper"
+        },
+        {
+            "id": "robot_neighbor",
+            "title": "The Robot Next Door",
+            "tags": [
+                "rule",
+                "funny"
+            ],
+            "mood": "playful",
+            "template": "in_this_town",
+            "idea": "In this town, a polite robot moves in and copies everything the neighbours do",
+            "hook": "A robot moved in. It copies everyone",
+            "places": [
+                "town_street",
+                "house_living"
+            ],
+            "style": "toy_plastic"
+        },
+        {
+            "id": "neon_curfew",
+            "title": "Neon Curfew",
+            "tags": [
+                "rule",
+                "night"
+            ],
+            "mood": "mystery",
+            "template": "in_this_town",
+            "idea": "In this town, the street lights choose who has to go home first",
+            "hook": "Here, the street lights pick who goes home",
+            "places": [
+                "night_city"
+            ],
+            "style": "neon_night"
+        },
+        {
+            "id": "moon_market",
+            "title": "The Moon Market",
+            "tags": [
+                "twist",
+                "fantasy"
+            ],
+            "mood": "epic",
+            "template": "plot_twist",
+            "idea": "A market only opens when the moon is full, and the shopkeeper sells memories",
+            "hook": "The market only opens under a full moon",
+            "places": [
+                "shop",
+                "night_city"
+            ],
+            "style": "space_glow"
+        },
+        {
+            "id": "arcade_champion",
+            "title": "The Arcade Champion",
+            "tags": [
+                "revenge",
+                "funny"
+            ],
+            "mood": "epic",
+            "template": "revenge",
+            "idea": "A show-off brags he is the arcade champion until a grandma takes the top score",
+            "hook": "He said nobody could beat his score",
+            "places": [
+                "shop",
+                "night_city"
+            ],
+            "style": "pixel_crunch"
+        }
+    ],
+    "styles": [
+        {
+            "id": "bubblegum_pop",
+            "name": "Bubblegum Pop",
+            "description": "Sweet bubblegum pinks and soda blues.",
+            "tags": [
+                "cute",
+                "bright"
+            ],
+            "characters": {
+                "tint": "#FF8FD1",
+                "tintAmount": 0.18,
+                "saturation": 1.2,
+                "brightness": 1.05,
+                "contrast": 1.0,
+                "hueShift": 0.0,
+                "posterize": 0
+            },
+            "world": {
+                "tint": "#8FD8FF",
+                "tintAmount": 0.3,
+                "saturation": 1.1,
+                "brightness": 1.08,
+                "contrast": 0.95,
+                "hueShift": 0.0,
+                "posterize": 0
+            },
+            "material": {
+                "roughness": 0.7,
+                "glow": 1.0,
+                "metallic": 0.0,
+                "reflectance": 0.45,
+                "clearCoat": 0.5,
+                "clearCoatRoughness": 0.15,
+                "rim": 0.0,
+                "rimColor": "#000000"
+            },
+            "light": {
+                "sun": 1.0,
+                "sunTint": "#FFFFFF",
+                "ambient": 1.0,
+                "ambientTint": "#FFFFFF",
+                "points": 1.0
+            },
+            "sky": {
+                "top": "#FF77C8",
+                "horizon": "#B5F3FF",
+                "mix": 0.8
+            },
+            "fog": {
+                "density": 1.0,
+                "add": 0.0,
+                "color": "#FFFFFF",
+                "colorMix": 0.0
+            },
+            "grade": {
+                "saturation": 1.25,
+                "contrast": 1.0,
+                "vibrance": 1.2,
+                "exposure": 0.1,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "shadowGamma": 1.0,
+                "midPoint": 1.0,
+                "highlightScale": 1.0,
+                "shadowsTint": "#808080",
+                "highlightsTint": "#808080",
+                "bloom": 0.18,
+                "vignette": 0.0,
+                "vignetteColor": "#000000",
+                "mono": false
+            },
+            "post": {
+                "grain": 0.0,
+                "scanlines": 0.0,
+                "chroma": 0.0,
+                "pixelate": 0.0,
+                "levels": 0,
+                "halftone": 0.0,
+                "paper": 0.0,
+                "paperColor": "#F3E9D2",
+                "outline": 0.0,
+                "leak": 0.0,
+                "leakColor": "#FF9A3C"
+            },
+            "caption": {
+                "font": "jakarta",
+                "fill": "#FFFFFF",
+                "emphasis": "#FF4FB4",
+                "stroke": "#5B1E73",
+                "strokeWidth": 0.2,
+                "shadow": true,
+                "uppercase": true,
+                "box": "#FF4FB4",
+                "ink": "#FFFFFF",
+                "shape": "pill",
+                "tilt": -2.0,
+                "endCard": "#5B1E73"
+            },
+            "particles": "none"
+        },
+        {
+            "id": "midnight_arcade",
+            "name": "Midnight Arcade",
+            "description": "Dark rooms lit by glowing cabinets.",
+            "tags": [
+                "night",
+                "glow",
+                "retro"
+            ],
+            "characters": {
+                "tint": "#FFFFFF",
+                "tintAmount": 0.0,
+                "saturation": 1.3,
+                "brightness": 1.0,
+                "contrast": 1.0,
+                "hueShift": 0.0,
+                "posterize": 0
+            },
+            "world": {
+                "tint": "#1E1240",
+                "tintAmount": 0.5,
+                "saturation": 1.3,
+                "brightness": 0.6,
+                "contrast": 1.2,
+                "hueShift": 0.0,
+                "posterize": 0
+            },
+            "material": {
+                "roughness": 0.6,
+                "glow": 3.0,
+                "metallic": 0.0,
+                "reflectance": 0.35,
+                "clearCoat": 0.0,
+                "clearCoatRoughness": 0.1,
+                "rim": 0.5,
+                "rimColor": "#00F0FF"
+            },
+            "light": {
+                "sun": 0.3,
+                "sunTint": "#8C6CFF",
+                "ambient": 0.6,
+                "ambientTint": "#7A5CFF",
+                "points": 2.4
+            },
+            "sky": {
+                "top": "#04010C",
+                "horizon": "#2B0B4F",
+                "mix": 1.0
+            },
+            "fog": {
+                "density": 1.0,
+                "add": 0.0,
+                "color": "#FFFFFF",
+                "colorMix": 0.0
+            },
+            "grade": {
+                "saturation": 1.3,
+                "contrast": 1.15,
+                "vibrance": 1.2,
+                "exposure": 0.0,
+                "temperature": 0.0,
+                "tint": 0.0,
+                "shadowGamma": 1.0,
+                "midPoint": 1.0,
+                "highlightScale": 1.0,
+                "shadowsTint": "#808080",
+                "highlightsTint": "#808080",
+                "bloom": 0.5,
+                "vignette": 0.45,
+                "vignetteColor": "#000000",
+                "mono": false
+            },
+            "post": {
+                "grain": 0.08,
+                "scanlines": 0.3,
+                "chroma": 2.0,
+                "pixelate": 0.0,
+                "levels": 0,
+                "halftone": 0.0,
+                "paper": 0.0,
+                "paperColor": "#F3E9D2",
+                "outline": 0.0,
+                "leak": 0.0,
+                "leakColor": "#FF9A3C"
+            },
+            "caption": {
+                "font": "mono",
+                "fill": "#FFFFFF",
+                "emphasis": "#00F0FF",
+                "stroke": "#2A004F",
+                "strokeWidth": 0.2,
+                "shadow": true,
+                "uppercase": true,
+                "box": "#FF2E88",
+                "ink": "#FFFFFF",
+                "shape": "square",
+                "tilt": 0.0,
+                "endCard": "#0B0420"
+            },
+            "particles": "sparkle"
+        },
+        {
+            "id": "autumn_postcard",
+            "name": "Autumn Postcard",
+            "description": "Orange leaves, soft haze and a paper edge.",
+            "tags": [
+                "warm",
+                "seasonal"
+            ],
+            "characters": {
+                "tint": "#E8A15C",
+                "tintAmount": 0.12,
+                "saturation": 1.0,
+                "brightness": 1.0,
+                "contrast": 1.0,
+                "hueShift": 0.0,
+                "posterize": 0
+            },
+            "world": {
+                "tint": "#D9792B",
+                "tintAmount": 0.3,
+                "saturation": 1.05,
+                "brightness": 0.98,
+                "contrast": 1.0,
+                "hueShift": 0.0,
+                "posterize": 0
+            },
+            "material": {
+                "roughness": 1.0,
+                "glow": 1.0,
+                "metallic": 0.0,
+                "reflectance": 0.35,
+                "clearCoat": 0.0,
+                "clearCoatRoughness": 0.1,
+                "rim": 0.0,
+                "rimColor": "#000000"
+            },
+            "light": {
+                "sun": 0.95,
+                "sunTint": "#FFD3A0",
+                "ambient": 1.0,
+                "ambientTint": "#FFE2C4",
+                "points": 1.0
+            },
+            "sky": {
+                "top": "#F29E5C",
+                "horizon": "#FCE8C8",
+                "mix": 0.6
+            },
+            "fog": {
+                "density": 1.6,
+                "add": 0.005,
+                "color": "#F6D2A8",
+                "colorMix": 0.7
+            },
+            "grade": {
+                "saturation": 1.05,
+                "contrast": 1.02,
+                "vibrance": 1.1,
+                "exposure": 0.0,
+                "temperature": 0.3,
+                "tint": 0.0,
+                "shadowGamma": 1.0,
+                "midPoint": 1.0,
+                "highlightScale": 1.0,
+                "shadowsTint": "#808080",
+                "highlightsTint": "#808080",
+                "bloom": 0.1,
+                "vignette": 0.3,
+                "vignetteColor": "#000000",
+                "mono": false
+            },
+            "post": {
+                "grain": 0.08,
+                "scanlines": 0.0,
+                "chroma": 0.0,
+                "pixelate": 0.0,
+                "levels": 0,
+                "halftone": 0.0,
+                "paper": 0.25,
+                "paperColor": "#F3E9D2",
+                "outline": 0.0,
+                "leak": 0.0,
+                "leakColor": "#FF9A3C"
+            },
+            "caption": {
+                "font": "serif",
+                "fill": "#FFF8EC",
+                "emphasis": "#FF9E2C",
+                "stroke": "#4A2208",
+                "strokeWidth": 0.2,
+                "shadow": true,
+                "uppercase": false,
+                "box": "#FFE2B8",
+                "ink": "#4A2208",
+                "shape": "tag",
+                "tilt": -2.0,
+                "endCard": "#4A2208"
+            },
+            "particles": "none"
+        },
+        {
+            "id": "sepia_memory",
+            "name": "Sepia Memory",
+            "description": "An old photograph: brown tones, soft focus, dust.",
+            "tags": [
+                "vintage",
+                "drama"
+            ],
+            "characters": {
+                "tint": "#FFFFFF",
+                "tintAmount": 0.0,
+                "saturation": 1.0,
+                "brightness": 1.0,
+                "contrast": 1.0,
+                "hueShift": 0.0,
+                "posterize": 0
+            },
+            "world": {
+                "tint": "#FFFFFF",
+                "tintAmount": 0.0,
+                "saturation": 1.0,
+                "brightness": 1.0,
+                "contrast": 1.0,
+                "hueShift": 0.0,
+                "posterize": 0
+            },
+            "material": {
+                "roughness": 1.0,
+                "glow": 1.0,
+                "metallic": 0.0,
+                "reflectance": 0.35,
+                "clearCoat": 0.0,
+                "clearCoatRoughness": 0.1,
+                "rim": 0.0,
+                "rimColor": "#000000"
+            },
+            "light": {
+                "sun": 1.0,
+                "sunTint": "#FFFFFF",
+                "ambient": 0.9,
+                "ambientTint": "#FFFFFF",
+                "points": 1.0
+            },
+            "sky": {
+                "top": "#3D9BFF",
+                "horizon": "#BFE8FF",
+                "mix": 0.0
+            },
+            "fog": {
+                "density": 1.0,
+                "add": 0.0,
+                "color": "#FFFFFF",
+                "colorMix": 0.0
+            },
+            "grade": {
+                "saturation": 0.25,
+                "contrast": 1.1,
+                "vibrance": 1.0,
+                "exposure": 0.0,
+                "temperature": 0.6,
+                "tint": 0.05,
+                "shadowGamma": 1.1,
+                "midPoint": 1.0,
+                "highlightScale": 1.0,
+                "shadowsTint": "#808080",
+                "highlightsTint": "#808080",
+                "bloom": 0.15,
+                "vignette": 0.55,
+                "vignetteColor": "#2A1A08",
+                "mono": false
+            },
+            "post": {
+                "grain": 0.25,
+                "scanlines": 0.0,
+                "chroma": 0.0,
+                "pixelate": 0.0,
+                "levels": 0,
+                "halftone": 0.0,
+                "paper": 0.15,
+                "paperColor": "#E8D2A6",
+                "outline": 0.0,
+                "leak": 0.0,
+                "leakColor": "#FF9A3C"
+            },
+            "caption": {
+                "font": "serif",
+                "fill": "#FFF4DC",
+                "emphasis": "#FFD27F",
+                "stroke": "#2A1A08",
+                "strokeWidth": 0.16,
+                "shadow": true,
+                "uppercase": false,
+                "box": "#EAD7B0",
+                "ink": "#2A1A08",
+                "shape": "square",
+                "tilt": 0.0,
+                "endCard": "#2A1A08"
+            },
+            "particles": "none"
+        }
+    ]
+}

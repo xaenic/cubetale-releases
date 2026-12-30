@@ -1,0 +1,20 @@
+{
+    "packs": [
+        {
+            "id": "starter-pack-1",
+            "version": 1,
+            "title": "Starter Pack 1",
+            "description": "34 characters, 17 places, 23 story ideas and 4 art styles to start from.",
+            "url": "https://raw.githubusercontent.com/xaenic/cubetale-releases/main/packs/starter-pack-1.json",
+            "sha256": "059a90bf7c4c15c88df4fa8d4248767f94a4e0e8540ef3b2cbca5117e0398141",
+            "size": 76132,
+            "minAppVersionCode": 2,
+            "tags": [
+                "characters",
+                "worlds",
+                "ideas",
+                "styles"
+            ]
+        }
+    ]
+}
