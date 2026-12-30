@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "apk": "https://github.com/xaenic/cubetale-releases/releases/download/v0.4.0/Cubetale-0.4.0.apk",
-  "sha256": "0ba616f20dc4551ba9dbd6320e5698a5b81f900a5ba5746ec77ff3aad609979f",
-  "size": 31186030,
-  "notes": "Living world with AI crowds, videos up to 3 minutes, sound in the preview, a language picker, Groq and Gemini voices, UI fixes and a ChatGPT sign-in fix."
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "apk": "https://github.com/xaenic/cubetale-releases/releases/download/v0.5.0/cubetale-0.5.0.apk",
+  "sha256": "7e740f358ba8b9af8f136526ef525ecfd2f11dfb4cde5f67082876e359ce0be0",
+  "size": 31498778,
+  "notes": "New: one simple New video screen (idea, niche, look, language, length up to 10 min; AI crew or make it yourself). Character looks: blocky, capsule, plush, paper, clay. AI story ideas on Home + notifications. Better camera framing. The AI you pick is really used now (retries rate limits, no silent offline). ChatGPT sign-in fixed."
 }
