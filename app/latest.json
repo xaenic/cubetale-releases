@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3.0",
-  "apk": "https://github.com/xaenic/cubetale-releases/releases/download/v0.3.0/Cubetale-0.3.0.apk",
-  "sha256": "1b201799a7fcaeaeaf80a494e15891bc9a472a9558fbe114cd86e9f1bbea1335",
-  "size": 30971652,
-  "notes": "An AI crew makes the whole video from one idea. ChatGPT sign-in, Gemini and Claude, 15 art styles, 60 characters, 39 scenarios, props, sets and content packs."
+  "versionCode": 4,
+  "versionName": "0.4.0",
+  "apk": "https://github.com/xaenic/cubetale-releases/releases/download/v0.4.0/Cubetale-0.4.0.apk",
+  "sha256": "0ba616f20dc4551ba9dbd6320e5698a5b81f900a5ba5746ec77ff3aad609979f",
+  "size": 31186030,
+  "notes": "Living world with AI crowds, videos up to 3 minutes, sound in the preview, a language picker, Groq and Gemini voices, UI fixes and a ChatGPT sign-in fix."
 }
