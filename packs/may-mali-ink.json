@@ -1,0 +1,143 @@
+{
+  "id": "may-mali-ink",
+  "version": 1,
+  "title": "May Mali — Ink Horror",
+  "description": "Original red-hoodie storyteller with a pale round face, messy hair, nervous expression and a dark illustrated horror look. For the Capsule character look.",
+  "characters": [
+    {
+      "id": "may_mali",
+      "name": "May Mali",
+      "tags": [
+        "may mali",
+        "mali",
+        "red hoodie",
+        "storyteller",
+        "narrator",
+        "horror",
+        "mystery",
+        "tagalog",
+        "pinoy",
+        "cartoon"
+      ],
+      "spec": {
+        "name": "May Mali",
+        "seed": 31122026,
+        "body": {
+          "build": "teen",
+          "height": 0.9,
+          "headSize": 1.5,
+          "width": 0.9
+        },
+        "skin": "#E8C5B1",
+        "hair": {
+          "style": "messy",
+          "color": "#382529"
+        },
+        "top": {
+          "style": "hoodie",
+          "color": "#963937",
+          "pattern": "solid",
+          "patternColor": "#592529"
+        },
+        "bottom": {
+          "style": "leggings",
+          "color": "#211A1D"
+        },
+        "shoes": "#211A1D",
+        "shoeStyle": "sneakers",
+        "accessories": [],
+        "face": {
+          "expression": "confused",
+          "blush": false,
+          "freckles": false,
+          "wrinkles": false
+        }
+      }
+    }
+  ],
+  "styles": [
+    {
+      "id": "may_mali_ink",
+      "name": "May Mali Ink",
+      "description": "Matte 2.5D ink cartoon, deep rust red surroundings, black outlines, subdued colors, soft paper grain and vignette. Pair with Capsule.",
+      "tags": [
+        "horror",
+        "mystery",
+        "ink",
+        "2d",
+        "cartoon",
+        "tagalog",
+        "suspense"
+      ],
+      "characters": {
+        "saturation": 0.92,
+        "brightness": 1.02,
+        "contrast": 1.06
+      },
+      "world": {
+        "tint": "#793B32",
+        "tintAmount": 0.28,
+        "saturation": 0.67,
+        "brightness": 0.76,
+        "contrast": 1.1
+      },
+      "material": {
+        "roughness": 2,
+        "glow": 0.35,
+        "metallic": 0,
+        "reflectance": 0.08,
+        "clearCoat": 0,
+        "rim": 0.6,
+        "rimColor": "#180F16"
+      },
+      "light": {
+        "sun": 0.9,
+        "sunTint": "#FFD3AA",
+        "ambient": 0.87,
+        "ambientTint": "#E7BCC4",
+        "points": 0.65
+      },
+      "sky": {
+        "top": "#2D111B",
+        "horizon": "#9E4A38",
+        "mix": 0.88
+      },
+      "fog": {
+        "density": 1,
+        "color": "#6D3032",
+        "colorMix": 0.3
+      },
+      "grade": {
+        "saturation": 0.91,
+        "contrast": 1.13,
+        "vibrance": 0.91,
+        "exposure": -0.08,
+        "temperature": 0.13,
+        "tint": 0.03,
+        "bloom": 0,
+        "vignette": 0.43,
+        "vignetteColor": "#180D14"
+      },
+      "post": {
+        "grain": 0.13,
+        "paper": 0.12,
+        "paperColor": "#E2B5A1",
+        "outline": 0.48
+      },
+      "caption": {
+        "font": "bricolage",
+        "fill": "#F7E3D0",
+        "emphasis": "#F0A28D",
+        "stroke": "#1B1017",
+        "strokeWidth": 0.18,
+        "shadow": true,
+        "uppercase": false,
+        "box": "#712C31",
+        "ink": "#F7E3D0",
+        "shape": "round",
+        "tilt": 0,
+        "endCard": "#201016"
+      }
+    }
+  ]
+}

@@ -15,6 +15,20 @@
                 "ideas",
                 "styles"
             ]
+        },
+        {
+            "id": "may-mali-ink",
+            "version": 1,
+            "title": "May Mali — Ink Horror",
+            "description": "Original red-hoodie storyteller with a pale round face, messy hair, nervous expression and a dark illustrated horror look. For the Capsule character look.",
+            "url": "https://raw.githubusercontent.com/xaenic/cubetale-releases/main/packs/may-mali-ink.json",
+            "sha256": "99ecd66774cee2f940e809006febe5dcdcd3fe74447ff04d6ac06f22940ca0a0",
+            "size": 3327,
+            "minAppVersionCode": 2,
+            "tags": [
+                "characters",
+                "styles"
+            ]
         }
     ]
 }
